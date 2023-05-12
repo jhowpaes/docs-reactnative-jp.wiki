@@ -127,7 +127,7 @@ Essas estruturas que utilizo em meus projetos pessoais e de alguns clientes da m
 - **redux:** Aqui estão os arquivos relacionados ao Redux para gerenciamento de estado.
 - **services:** Este diretório contém todos os serviços (por exemplo, chamadas de API) que são usados pelos ViewModel.
 
-A regra geral é que as Views se comunicam com os ViewModel, que por sua vez lidam com os Models e Services. Os ViewModel expõem dados para as Views, mas não têm conhecimento direto da interface do usuário. Este é um padrão comum usado para separar a lógica de negócios da lógica de apresentação, tornando o código mais gerenciável e escalável.
+🚨 A regra geral é que as Views se comunicam com os ViewModel, que por sua vez lidam com os Models e Services. Os ViewModel expõem dados para as Views, mas não têm conhecimento direto da interface do usuário. Este é um padrão comum usado para separar a lógica de negócios da lógica de apresentação, tornando o código mais gerenciável e escalável.
 
 ## Estrutura com MVC
 
@@ -185,7 +185,7 @@ A regra geral é que as Views se comunicam com os ViewModel, que por sua vez lid
 - **redux:** Aqui estão os arquivos relacionados ao Redux para gerenciamento de estado.
 - **services:** Este diretório contém todos os serviços (por exemplo, chamadas de API) que são usados pelos Controllers.
 
-A regra geral é que as Views se comunicam com os Controllers, que por sua vez lidam com os Models e Services. Os Controllers gerenciam e coordenam a lógica de negócios, atualizando as Views conforme necessário. Este é um padrão comum usado para separar a lógica de negócios da lógica de apresentação, tornando o código mais gerenciável e escalável.
+🚨 A regra geral é que as Views se comunicam com os Controllers, que por sua vez lidam com os Models e Services. Os Controllers gerenciam e coordenam a lógica de negócios, atualizando as Views conforme necessário. Este é um padrão comum usado para separar a lógica de negócios da lógica de apresentação, tornando o código mais gerenciável e escalável.
 
 ## Estrutura para monorepo
 
