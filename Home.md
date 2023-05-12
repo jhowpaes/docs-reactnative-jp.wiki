@@ -1,4 +1,4 @@
-# Menu de documentos do react native para estudo pessoal.
+# Estudos e estruturas de uso pessoal do react native.
 
 - [Novidades]()
 - [Estrutura de pastas]()
